@@ -1,3 +1,8 @@
+# リポジトリをforkする
+カリキュラムの都合上直接cloneを行うのではなく必ずご自身のアカウントにforkしてからcloneを行うようにしてください
+
+[![Image from Gyazo](https://t.gyazo.com/teams/startup-technology/de1385ab0a922e05bb55949f8a0e8ee8.gif)](https://startup-technology.gyazo.com/de1385ab0a922e05bb55949f8a0e8ee8)
+
 # サンプルコードの確認方法
 - ターミナルから`ruby get_rails_group.rb`を実行してカリキュラム一覧が出力されることを確認してください。
 - ターミナルから`ruby how_many_cats.rb 5`を実行して`5`が出力されることを確認してください。
