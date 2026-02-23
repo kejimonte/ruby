@@ -31,5 +31,16 @@ curriculum_data = [
   ["Admin課題", 4]
 ]
 
+result = curriculum_data
+  .group_by { |data| data[1] }
+  .map do |hour, group|
+    {
+      hour: hour,
+      count: group.size,
+      contents: group.map { |data| data[0] }
+    }
+  end
+  .sort_by { |group| -group[:hour] }
+
 # 動作確認サンプル
-puts curriculum_data
+puts result
